@@ -1,0 +1,6 @@
+com/fsad/skill16/Skill16Application.class
+com/fsad/skill16/controller/GlobalExceptionHandler.class
+com/fsad/skill16/service/StudentService.class
+com/fsad/skill16/repository/StudentRepository.class
+com/fsad/skill16/controller/StudentController.class
+com/fsad/skill16/model/Student.class
